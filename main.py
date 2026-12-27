@@ -1,6 +1,6 @@
 from pathlib import Path
 
-fridge_gripe = "You open me at 2 a.m., stare like I owe you money, shut me, then reopen me hoping the leftovers unionized into cake."
-fridge_target = Path("/output/entry.txt")
-fridge_target.parent.mkdir(parents=True, exist_ok=True)
-fridge_target.write_text(fridge_gripe.strip())
+fridge_voice_line = "You call me empty, then stand in my light at 2 a.m. eating shredded cheese like a raccoon reviewing its life choices."
+fridge_voice_path = Path("/output/entry.txt")
+fridge_voice_path.parent.mkdir(parents=True, exist_ok=True)
+fridge_voice_path.write_text(fridge_voice_line.strip())
